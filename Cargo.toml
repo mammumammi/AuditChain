@@ -1,0 +1,16 @@
+[package]
+name = "audit_chain"
+description = "Audit chain that stores audit logs that are privacy-first and secure the way it should be"
+version = "0.0.0"
+license = "Unlicense"
+authors.workspace = true
+homepage.workspace = true
+repository.workspace = true
+edition.workspace = true
+publish = false
+
+[dependencies]
+docify = { workspace = true }
+
+[features]
+generate-readme = []
