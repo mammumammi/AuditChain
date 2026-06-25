@@ -1,6 +1,6 @@
 [package]
-name = "audit_chain"
-description = "Audit chain that stores audit logs that are privacy-first and secure the way it should be"
+name = "parachain-template"
+description = "A parachain-template helper crate to keep documentation in sync with the template's components."
 version = "0.0.0"
 license = "Unlicense"
 authors.workspace = true

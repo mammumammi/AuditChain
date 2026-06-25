@@ -1,21 +1,28 @@
+[settings]
+timeout = 1000
+provider = "native"
+
 [relaychain]
 default_command = "polkadot"
 chain = "rococo-local"
 
-[[relaychain.nodes]]
-name = "alice"
-validator = true
-ws_port = 9944
+  [[relaychain.nodes]]
+  name = "alice"
+  validator = true
+  rpc_port = 9944
 
-[[relaychain.nodes]]
-name = "bob"
-validator = true
-ws_port = 9955
+  [[relaychain.nodes]]
+  name = "bob"
+  validator = true
+  rpc_port = 9955
 
 [[parachains]]
-id = 1000
+id = 5183
+cumulus_based = true
+chain_spec_path = "./auditchain_chain_spec.json"
 
-[parachains.collator]
-name = "charlie"
-ws_port = 9988
-command = "parachain-template-node"
+  [[parachains.collators]]
+  name = "auditchain-collator"
+  command = "/Users/mammu/CodeWorks/AuditChain/blockchain/sdk/polkadot-sdk/target/release/polkadot-parachain"
+  args = ["--force-authoring","--unsafe-rpc-external"]
+  rpc_port = 9988
